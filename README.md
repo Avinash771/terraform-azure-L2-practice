@@ -1,0 +1,1 @@
+# terraform-azure-L2-practice
