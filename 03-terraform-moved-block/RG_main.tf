@@ -14,9 +14,13 @@ provider "azurerm" {
 }
 
 # Create a resource group
-resource "azurerm_resource_group" "rg_new" {
+resource "azurerm_resource_group" "rg_final" {
   name     = "Cloudy-resources"
   location = "West Europe"
 }
 
+moved {
+  from = azurerm_resource_group.rg_new
+  to   = azurerm_resource_group.rg_final
+}
 
